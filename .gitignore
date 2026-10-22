@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules/
+dist/
+build/
+
+# secrets and local config – never commit
+.env
+.env.*
+!.env.example
+
+# logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
